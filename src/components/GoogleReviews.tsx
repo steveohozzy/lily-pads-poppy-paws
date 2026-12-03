@@ -41,7 +41,7 @@ const googleReviewsUrl =
 
 function Stars() {
   return (
-    <span className="google-review-stars" aria-label="5 out of 5 stars">
+    <span className="google-review-stars" role="img" aria-label="5 out of 5 stars">
       {Array.from({ length: 5 }, (_, index) => (
         <Star key={index} size={17} fill="currentColor" strokeWidth={1.5} />
       ))}
