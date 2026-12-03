@@ -4,6 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import { business } from "@/lib/business";
 import { getSiteSettings } from "@/lib/storyblok";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.domain),
@@ -83,6 +84,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <SiteHeader settings={settings} />
         <main>{children}</main>
         <SiteFooter settings={settings} />
+        <Analytics />
       </body>
     </html>
   );
